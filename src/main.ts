@@ -15,7 +15,7 @@ async function bootstrap() {
     }),
   );
 
-  // Configuração do Swagger (Tarefa 4)
+  // Configuração do Swagger
   const config = new DocumentBuilder()
     .setTitle('CMP2305 - API RESTful')
     .setDescription(
